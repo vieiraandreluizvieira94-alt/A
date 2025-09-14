@@ -1,0 +1,22 @@
+class GirarExtensao {
+  getInfo() {
+    return {
+      id: 'girar10',
+      name: 'Extensão Girar',
+      blocks: [
+        {
+          opcode: 'girar10',
+          blockType: Scratch.BlockType.COMMAND,
+          text: 'girar 10 graus'
+        }
+      ]
+    };
+  }
+
+  girar10(args, util) {
+    // Pega o sprite atual e gira 10°
+    util.target.setDirection(util.target.direction + 10);
+  }
+}
+
+Scratch.extensions.register(new GirarExtensao());
